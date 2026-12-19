@@ -30,6 +30,12 @@ Check each project's README, license, release notes and testing documentation be
 
 Feedback and constructive suggestions are welcome. See the individual project for contribution instructions.
 
+## Licensing
+
+Our models, OpenSCAD designs, printable files and related documentation default to [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may print and modify them for personal, noncommercial use. When sharing noncommercially, give credit and follow ShareAlike for adaptations.
+
+Each repository's license takes precedence. See our [licensing policy](https://github.com/papasbikeworks/.github/blob/main/LICENSING.md) for attribution guidance and commercial licensing.
+
 ---
 
 **Papa's Bike Works | Bicycle restoration, maintenance and workshop innovation**

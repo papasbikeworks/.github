@@ -22,6 +22,8 @@ git push -u origin main
 
 ## Maintenance
 
-Update the profile as projects are published. Each project should have its own license, README, print settings and testing notes. No blanket license is assigned by this configuration repository.
+Update the profile as projects are published. Each project should have its own license, README, print settings and testing notes.
+
+The [organization licensing policy](LICENSING.md) describes the CC BY-NC-SA 4.0 default for models, design files, printable files and associated documentation. It covers attribution, sharing adaptations, commercial licensing and limits for functional objects. Each repository's license takes precedence. This configuration repository does not automatically apply a license to other repositories.
 
 `AGENTS.md` applies to work in this repository; copy or adapt it into other repositories as needed. It is not automatically inherited by Codex across repositories.

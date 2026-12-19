@@ -13,4 +13,6 @@ Include actual results or state that testing has not been performed.
 - [ ] Source and documentation updated where applicable
 - [ ] Compatibility and limitations documented
 - [ ] Test status accurately reported
+- [ ] Contributions comply with the applicable repository license
+- [ ] Third-party intellectual property reviewed, permissions verified and required credits and notices included where applicable
 - [ ] No credentials or private information included
