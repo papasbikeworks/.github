@@ -1,0 +1,22 @@
+name: Bug or model issue
+description: Report a reproducible problem with a published project
+title: "[Issue]: "
+body:
+  - type: textarea
+    attributes:
+      label: Problem and expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Project and version
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Printer, material, settings, software and photographs (if applicable)

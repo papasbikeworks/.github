@@ -1,0 +1,15 @@
+name: Feature or model suggestion
+description: Suggest a new workshop solution or improvement
+title: "[Suggestion]: "
+body:
+  - type: textarea
+    attributes:
+      label: Workshop problem or use case
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed solution and relevant dimensions
+  - type: textarea
+    attributes:
+      label: Constraints, alternatives and safety considerations
