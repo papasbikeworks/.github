@@ -14,7 +14,8 @@ body:
       required: true
   - type: textarea
     attributes:
-      label: Steps to reproduce
+      label: Steps or observed failure conditions
+      description: Do not repeat unsafe tests. Report software vulnerabilities privately.
     validations:
       required: true
   - type: textarea

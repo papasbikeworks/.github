@@ -12,3 +12,4 @@
 - Use `© Papa's Bike Works, LLC` for work the company owns. Verify third-party permissions and license compatibility. Preserve existing credits, copyright notices and license notices.
 - Describe noncommercial designs as publicly available or noncommercial. Avoid open source claims and claims of patent protection.
 - Review changes and report checks actually performed. Do not push or publish without authorization.
+- Use Papa's Design Lab and “Real Problems. Practical Designs.” for the series. Preserve the parent site's slogan. Keep [organization policy](LICENSING.md) authoritative for defaults. Link to the website catalog and project documentation without maintaining a second inventory.

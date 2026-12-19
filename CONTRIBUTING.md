@@ -8,4 +8,6 @@ Contributions must be compatible with the applicable repository license, which t
 
 For model changes, include editable source, units, parameter descriptions, affected dimensions, print settings and any actual test results. Clearly distinguish untested proposals from tested designs. Do not claim a design is safe or validated without evidence.
 
+For [Design Lab models](https://github.com/papasbikeworks/3d-models), follow the local model standard and check packaged notices before proposing a release.
+
 Keep pull requests focused and update relevant documentation. Do not submit confidential information or material you lack permission to distribute.

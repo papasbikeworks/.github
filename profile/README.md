@@ -6,22 +6,19 @@ Welcome to the official GitHub organization for [Papa's Bike Works](https://papa
 
 We explore bicycle restoration, maintenance and repair, with an emphasis on understanding how things work and keeping bicycles on the road.
 
-## Workshop projects
+## Papa's Design Lab
 
-This organization is home to our growing collection of:
+**Real Problems. Practical Designs.**
 
-- Custom 3D-printable workshop tools and fixtures
-- Parametric OpenSCAD models
-- Bicycle maintenance and technical reference material
-- Design revisions, print instructions and documented testing
+We start with a problem at the workbench, take measurements and design tools and fixtures in OpenSCAD. Follow the work from the first sketch through printing and testing.
 
-## From concept to workshop
-
-Our design workflow combines ChatGPT and Codex, Visual Studio Code, OpenSCAD and Bambu Studio. We develop prototypes, print them, evaluate their performance and refine the designs based on real workshop experience.
+- [Explore Papa's Design Lab](https://papasbikeworks.com/design-lab) for the project list and publication updates.
+- [Browse the 3D models repository](https://github.com/papasbikeworks/3d-models) for files, instructions and test notes as they become available.
 
 ## Explore Papa's Bike Works
 
 - [Website](https://papasbikeworks.com/) — project documentation and workshop resources
+- [YouTube](https://www.youtube.com/@PapasBikeWorks) — workshop videos
 - [Repositories](https://github.com/orgs/papasbikeworks/repositories) — source files and published projects
 
 ## Using our designs
